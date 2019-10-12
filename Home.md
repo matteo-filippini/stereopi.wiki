@@ -7,6 +7,10 @@ iface wlan0 inet dhcp
 wpa-ssid {ssid}  
 wpa-psk  {password}  
 ps. se non trova la rete wifi blocca il client dhcp e non va neanche l'eth
+- cambiare grandezza swap file  
+sudo nano /etc/dphys-swapfile  
+sudo /etc/init.d/dphys-swapfile stop  
+sudo /etc/init.d/dphys-swapfile start
 
 installazione pacchetti utili: sudo apt install 
 - python3-pip
