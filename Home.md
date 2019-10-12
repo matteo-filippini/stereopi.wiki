@@ -13,6 +13,7 @@ installazione pacchetti utili: sudo apt install
 - screen (screen -r per riprendere)
 
 comandi utili
+- sudo apt-get update && sudo apt-get upgrade
 - df -h //spazio disco
 
 
