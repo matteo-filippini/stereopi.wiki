@@ -8,8 +8,12 @@ wpa-ssid {ssid}
 wpa-psk  {password}  
 ps. se non trova la rete wifi blocca il client dhcp e non va neanche l'eth
 
-installazione pacchetti utili:
+installazione pacchetti utili: sudo apt install 
 - python3-pip
+- screen (screen -r per riprendere)
+
+comandi utili
+- df -h //spazio disco
 
 
 
