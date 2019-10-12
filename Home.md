@@ -1,14 +1,11 @@
 alcune cose utili:
 
 - per far funzione la chiavetta tplink t2u sul rpi3CM bisogna mettere in /lib/firmware/mediatek il firmware http://anduin.linuxfromscratch.org/sources/linux-firmware/mediatek/mt7610u.bin
-- connessione automatica wi-fi
-/etc/network/interfaces
-mettere
-auto wlan0
-iface wlan0 inet dhcp 
-wpa-ssid {ssid}
-wpa-psk  {password}
-
+- connessione automatica wi-fi: in /etc/network/interfaces mettere
+auto wlan0  
+iface wlan0 inet dhcp   
+wpa-ssid {ssid}  
+wpa-psk  {password}  
 ps. se non trova la rete wifi blocca il client dhcp e non va neanche l'eth
 
 installazione pacchetti utili:
