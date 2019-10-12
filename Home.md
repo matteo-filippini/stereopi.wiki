@@ -19,7 +19,7 @@ installazione pacchetti utili: sudo apt install
 comandi utili
 - sudo apt-get update && sudo apt-get upgrade
 - df -h //spazio disco
-
+- in python nomepacchetto.__version__
 
 
 
