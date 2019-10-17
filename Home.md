@@ -6,7 +6,8 @@ auto wlan0
 iface wlan0 inet dhcp   
 wpa-ssid {ssid}  
 wpa-psk  {password}  
-ps. se non trova la rete wifi blocca il client dhcp e non va neanche l'eth
+ps. se non trova la rete wifi blocca il client dhcp e non va neanche l'eth  
+alternativamente editare /etc/wpa_supplicant/wpa_supplicant.conf
 - cambiare grandezza swap file  
 sudo nano /etc/dphys-swapfile  
 sudo /etc/init.d/dphys-swapfile stop  
