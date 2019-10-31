@@ -21,6 +21,7 @@ comandi utili
 - sudo apt-get update && sudo apt-get upgrade
 - df -h //spazio disco
 - in python nomepacchetto.__version__
+- /usr/local/include/opencv4/opencv2 //dir installazione opencv
 
 
 
