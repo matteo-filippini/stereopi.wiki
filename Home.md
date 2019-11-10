@@ -23,5 +23,10 @@ comandi utili
 - in python nomepacchetto.__version__
 - /usr/local/include/opencv4/opencv2 //dir installazione opencv
 
+OpenCV
+- gtk ha bisogno del server X quindi da installare xserver-xorg e xinit  
+- va avviato con startx & mettere anybody in /etc/X11/Xwrapper.config per poterlo avviare da ssh  
+- opencv è stupido quindi bisogna specificare la variabile globale export DISPLAY=:0.0  
+
 
 
