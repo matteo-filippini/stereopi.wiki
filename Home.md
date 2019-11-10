@@ -28,5 +28,6 @@ OpenCV
 - va avviato con startx & mettere anybody in /etc/X11/Xwrapper.config per poterlo avviare da ssh  
 - opencv è stupido quindi bisogna specificare la variabile globale export DISPLAY=:0.0  
 
-
+Compilare con CMake  
+guardare qui https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_gcc_cmake/linux_gcc_cmake.html  
 
